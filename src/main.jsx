@@ -1,0 +1,426 @@
+import React from "react";
+import { createRoot } from "react-dom/client";
+import {
+ArrowRight,
+BadgeCheck,
+Boxes,
+ChevronRight,
+Layers3,
+Mail,
+MonitorSmartphone,
+Package,
+PenTool,
+Phone,
+Sparkles,
+} from "lucide-react";
+import "./styles.css";
+
+const caseStudies = [
+{
+title: "Front-End System",
+type: "Front-End",
+summary:
+"A React-based portfolio interface shaped around clear layout, reusable components, responsive behavior, and simple user flows.",
+impact: "Built with React",
+color: "case-frontend",
+target: "#front-end-system",
+cta: "View front-end system",
+},
+{
+title: "Graphic Design System",
+type: "Graphic Design",
+summary:
+"A structured visual system across packaging, campaign assets, and production-ready artwork with consistent brand logic.",
+impact: "Built for visual clarity",
+color: "case-design",
+target: "#packaging-system",
+cta: "View graphic design system",
+},
+{
+title: "3D System",
+type: "3D",
+summary:
+"Presentation-ready product mockups and spatial visuals that help packaging concepts feel tangible before production.",
+impact: "Visualized for approval",
+color: "case-3d",
+target: "#three-d-system",
+cta: "View 3D system",
+},
+];
+
+const tools = ["Adobe Suite", "Figma", "Visual Studio Code", "Blender 3D", "React"];
+
+const certificate = {
+title: "HTML, CSS, JavaScript, React",
+provider: "Udemy / YouAccel Training, Blue Digital Media",
+status: "Completed",
+};
+
+const experience = [
+{
+company: "Ticket To The Moon",
+duration: "5 years",
+role: "Visual & Graphic Design Manager",
+note:
+"A long-term creative chapter covering brand, media, packaging, visual and website management.",
+},
+{
+company: "Bali Safari Indonesia",
+duration: "2 years",
+role: "Graphic Designer",
+note:
+"Built professional foundations in visual communication, campaign assets, and production-ready design.",
+},
+{
+company: "BOLD Studio Team",
+duration: "3 years",
+role: "Front-End Web Developer",
+note:
+"Built front-end foundations through responsive layouts, interface systems, React components, and client-ready website experiences.",
+},
+];
+
+const packagingGallery = [
+{
+title: "2nd Tree product",
+type: "Packaging",
+src: "/packaging/second-tree-dieline.webp",
+},
+{
+title: "Hanging Chair product",
+type: "Packaging Box",
+src: "/packaging/hanging-chair-dieline.webp",
+},
+{
+title: "Lightest Strap product",
+type: "Wrap Packaging",
+src: "/packaging/lightest-strap-dieline.webp",
+},
+{
+title: "Pegs Set product",
+type: "Packaging",
+src: "/packaging/pegs-dieline.webp",
+},
+{
+title: "Retraceable keychain product",
+type: "Accessory packaging",
+src: "/packaging/keychain-dieline.webp",
+},
+{
+title: "Shipping box",
+type: "Box",
+src: "/packaging/shipping-box-dieline.webp",
+},
+{
+title: "Coorporate T-Shirt",
+type: "Banderole Packaging",
+src: "/packaging/tshirt-dieline.webp",
+},
+{
+title: "Door signage",
+type: "Box",
+src: "/packaging/door-signage-dieline.webp",
+},
+];
+
+const threeDGallery = [
+{
+title: "Booth concept",
+type: "Booth mockup",
+src: "/three-d/milklab-booth-02.webp",
+},
+{
+title: "Shop in mall concept",
+type: "Shop mockup",
+src: "/three-d/sanur-shop.webp",
+},
+{
+title: "Exhibition booth concept",
+type: "Exhibition booth mockup",
+src: "/three-d/exhibition-booth-side.webp",
+},
+{
+title: "Display concept",
+type: "Display mockup",
+src: "/three-d/display-stand.webp",
+},
+];
+
+const webProjectGallery = [
+{
+title: "BOLD Studio Team website",
+type: "Agency website",
+src: "/web-project/Screenshot%202026-07-06%20at%2014.35.23.png",
+note: "A front-end website built with React, JavaScript, HTML, and CSS.",
+href: "https://boldstudio.online",
+linkLabel: "Visit live site",
+},
+{
+title: "TTTM product customizer",
+type: "E-commerce UI",
+src: "/web-project/Screenshot%202026-07-06%20at%2012.29.17.png",
+note: "Front-end UI work focused on product customization, option selection, color selection, and responsive e-commerce layout.",
+href: "https://ticketothemoon.com",
+linkLabel: "Visit live site",
+},
+{
+title: "TTTM bundle interface",
+type: "UI prototype",
+src: "/web-project/Screenshot%202026-07-06%20at%2012.29.57.png",
+note: "Figma interface prototype for product bundles, built around reusable layout patterns and product components.",
+},
+{
+title: "TTTM product campaign layout",
+type: "Interface concept",
+src: "/web-project/Screenshot%202026-07-06%20at%2013.11.12.png",
+note: "Campaign concept exploring brand imagery, layout structure, and responsive visual composition.",
+},
+{
+title: "Nic Nic website",
+type: "Snack shop website",
+src: "/web-project/Screenshot%202026-07-06%20at%2014.40.18.png",
+note: "React landing page based on the client's brand guidelines, product storytelling, and mobile-friendly sections.",
+href: "https://nicnic.id",
+linkLabel: "Visit live site",
+},
+{
+title: "King Wijaya Elektronik website",
+type: "Electronics shop website",
+src: "/web-project/Screenshot%202026-07-06%20at%2014.52.31.png",
+note: "Private client preview for service cards, product inquiries, and contact form integration.",
+},
+];
+
+const systemShowcases = [
+{
+id: "front-end-system",
+eyebrow: "Front-End System",
+heading: "React-based interface direction built from clear, reusable sections.",
+body:
+"A compact system view for front-end work: structured layout, responsive components, direct navigation, and a clean visual rhythm for website projects.",
+cover: {
+type: "video",
+src: "/web-project/IMG_5774.MOV",
+label: "BOLD Studio website preview video",
+},
+gallery: webProjectGallery,
+},
+{
+id: "packaging-system",
+eyebrow: "Graphic Design System",
+heading: "Graphic design systems across packaging, magazine layouts, dielines, and product mockups.",
+body:
+"A compact system view showing how layout, production artwork, structural dielines, product labels, and presentation visuals work together across print and packaging formats.",
+cover: {
+type: "image",
+src: "/packaging/lifestyle-cover.webp",
+alt: "Lifestyle portrait holding finished Ticket To The Moon packaging",
+},
+gallery: packagingGallery,
+},
+{
+id: "three-d-system",
+eyebrow: "3D System",
+heading: "Presentation-ready mockups shaped for product review and visual clarity.",
+body:
+"A simple system view for showing dimensional thinking, product form, proportions, and visual decisions before final production assets are ready.",
+cover: {
+type: "video",
+src: "/three-d/dyfs-print-motion.mp4",
+label: "3D printing motion study video",
+},
+gallery: threeDGallery,
+},
+];
+
+function App() {
+return (
+<main>
+<section className="hero" id="top">
+<div className="hero-copy">
+<p className="eyebrow">Visual Designer / Front-End Web Developer</p>
+<h1>Visual designer and front-end web developer all in one package.</h1>
+<p className="hero-text">
+I’m Denny Berlin, a visual designer and front-end web developer from Malang, East Java, Indonesia. My work combines graphic design foundations with interface systems, responsive layouts, and React-based front-end experiences.
+</p>
+<div className="hero-actions">
+<a className="primary-action" href="#work">
+View Work <ArrowRight size={18} />
+</a>
+<a className="secondary-action" href="#contact">
+Contact Me
+</a>
+</div>
+
+<div className="hero-visual" aria-label="Portfolio preview artwork">
+<div className="product-board">
+<div className="board-header">
+<span></span>
+<span></span>
+<span></span>
+</div>
+<div className="package-scene">
+<div className="capability-icon frontend-icon">
+<MonitorSmartphone size={34} strokeWidth={1.8} />
+<strong>Front-End</strong>
+</div>
+<div className="capability-icon design-icon">
+<PenTool size={34} strokeWidth={1.8} />
+<strong>Graphic Design</strong>
+</div>
+<div className="capability-icon three-d-icon">
+<Boxes size={34} strokeWidth={1.8} />
+<strong>3D</strong>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section className="positioning">
+<div>
+<Sparkles size={24} />
+<h2>Portfolio Position</h2>
+</div>
+<p>
+<strong>Front-end focused visual designer with React-based UI experience.</strong>
+</p>
+</section>
+
+<section className="work-section" id="work">
+<div className="section-heading">
+<p className="eyebrow">Selected Work</p>
+<h2>Case studies built around business-ready design.</h2>
+</div>
+<div className="case-grid">
+{caseStudies.map((study) => (
+<article className="case-card" key={study.title}>
+<div className={`case-art ${study.color}`}>
+<div className="art-panel"></div>
+<div className="art-strip"></div>
+<div className="art-chip"></div>
+</div>
+<div className="case-content">
+<p>{study.type}</p>
+<h3>{study.title}</h3>
+<span>{study.impact}</span>
+<p>{study.summary}</p>
+<a href={study.target}>
+{study.cta} <ChevronRight size={16} />
+</a>
+</div>
+</article>
+))}
+</div>
+
+{systemShowcases.map((showcase) => (
+<section className="packaging-showcase" id={showcase.id} key={showcase.id}>
+<div className="packaging-intro">
+<p className="eyebrow">{showcase.eyebrow}</p>
+<h2>{showcase.heading}</h2>
+<p>{showcase.body}</p>
+</div>
+
+<div className="packaging-media packaging-media-large">
+{showcase.cover.type === "video" ? (
+<video
+src={showcase.cover.src}
+aria-label={showcase.cover.label}
+controls
+muted
+loop
+playsInline
+preload="metadata"
+/>
+) : (
+<img src={showcase.cover.src} alt={showcase.cover.alt} />
+)}
+</div>
+
+<div className="packaging-grid">
+{showcase.gallery.map((item) => (
+<figure className={`packaging-item ${item.layout || ""}`} key={`${showcase.id}-${item.title}`}>
+<img src={item.src} alt={`${item.title} ${item.type}`} loading="lazy" />
+<figcaption>
+<span>{item.type}</span>
+<strong>{item.title}</strong>
+{item.note ? <p>{item.note}</p> : null}
+{item.href ? (
+<a className="project-link" href={item.href} target="_blank" rel="noreferrer">
+{item.linkLabel || "Open project"} <ArrowRight size={14} />
+</a>
+) : null}
+</figcaption>
+</figure>
+))}
+</div>
+</section>
+))}
+</section>
+
+<section className="skills-section" id="skills">
+<div className="tool-panel">
+<div className="tool-panel-head">
+<Layers3 size={22} />
+<h3>Tools</h3>
+</div>
+<div className="tool-tags">
+{tools.map((tool) => (
+<span key={tool}>{tool}</span>
+))}
+</div>
+</div>
+<div className="certificate-card">
+<div className="certificate-head">
+<BadgeCheck size={22} />
+<h3>Verified Certificate</h3>
+</div>
+<div>
+<strong>{certificate.title}</strong>
+<p>{certificate.provider}</p>
+<span>{certificate.status}</span>
+</div>
+</div>
+</section>
+
+<section className="timeline-section">
+<p className="eyebrow">Career Direction</p>
+<h2>From visual design foundations to creative leadership to front-end web development.</h2>
+<div className="experience-list">
+{experience.map((item) => (
+<article className="experience-card" key={item.company}>
+<div>
+<span>{item.duration}</span>
+<h3>{item.company}</h3>
+</div>
+<div>
+<strong>{item.role}</strong>
+<p>{item.note}</p>
+</div>
+</article>
+))}
+</div>
+</section>
+
+<section className="contact-section" id="contact">
+<div>
+<p className="eyebrow">Next Role</p>
+<h2>Available for visual design and front-end web development roles.</h2>
+</div>
+<div className="contact-actions">
+<a className="mail-action" href="mailto:dbl.art.design@gmail.com">
+<Mail size={18} />
+dbl.art.design@gmail.com
+</a>
+<a className="phone-action" href="https://wa.me/6281236975583?text=Hello Denny! I would like to discuss about your application.">
+<Phone size={18} />
++6281236975583
+</a>
+</div>
+</section>
+</main>
+);
+}
+
+createRoot(document.getElementById("root")).render(<App />);
