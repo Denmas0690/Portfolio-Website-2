@@ -160,6 +160,13 @@ href: "https://boldstudio.online",
 linkLabel: "Visit live site",
 },
 {
+title: "DYFS Tracker App",
+type: "Android app",
+src: "/app/WhatsApp Image 2026-07-07 at 16.15.10.webp",
+note: "Built with Kotlin as an Android app that connects with a physical tracking device.",
+layout: "app-preview",
+},
+{
 title: "TTTM product customizer",
 type: "E-commerce UI",
 src: "/web-project/Screenshot%202026-07-06%20at%2012.29.17.png",

@@ -469,6 +469,11 @@ object-fit: cover;
 object-position: center;
 }
 
+.packaging-item.app-preview img {
+object-fit: cover;
+object-position: center;
+}
+
 .packaging-item figcaption {
 display: flex;
 min-height: 86px;
