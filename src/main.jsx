@@ -15,7 +15,6 @@ Sparkles,
 } from "lucide-react";
 import "./styles.css";
 
-
 const caseStudies = [
 {
 title: "Front-End System",
@@ -154,7 +153,7 @@ src: "/three-d/display-stand.webp",
 const webProjectGallery = [
 {
 title: "BOLD Studio Team website",
-type: "Agency website",
+type: "Website Agency",
 src: "/web-project/Screenshot%202026-07-06%20at%2014.35.23.png",
 note: "A front-end website built with React, JavaScript, HTML, and CSS.",
 href: "https://boldstudio.online",
@@ -193,6 +192,8 @@ title: "King Wijaya Elektronik website",
 type: "Electronics shop website",
 src: "/web-project/Screenshot%202026-07-06%20at%2014.52.31.png",
 note: "Private client preview for service cards, product inquiries, and contact form integration.",
+href: "https://kingwijayaelektronik.id",
+linkLabel: "Visit live site",
 },
 ];
 
