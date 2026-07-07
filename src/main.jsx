@@ -15,6 +15,7 @@ Sparkles,
 } from "lucide-react";
 import "./styles.css";
 
+
 const caseStudies = [
 {
 title: "Front-End System",
