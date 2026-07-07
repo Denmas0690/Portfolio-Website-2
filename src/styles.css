@@ -464,6 +464,11 @@ grid-column: span 2;
 object-fit: cover;
 }
 
+.packaging-item.photo img {
+object-fit: cover;
+object-position: center;
+}
+
 .packaging-item figcaption {
 display: flex;
 min-height: 86px;
