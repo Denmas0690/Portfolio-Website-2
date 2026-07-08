@@ -422,9 +422,9 @@ preload="metadata"
 <h2>Available for visual design and front-end web development roles.</h2>
 </div>
 <div className="contact-actions">
-<a className="mail-action" href="mailto:dbl.art.design@gmail.com">
+<a className="mail-action" href="mailto:dennyberlin@proton.me">
 <Mail size={18} />
-dbl.art.design@gmail.com
+dennyberlin@proton.me
 </a>
 <a className="phone-action" href="https://wa.me/6281236975583?text=Hello Denny! I would like to discuss about your application.">
 <Phone size={18} />
