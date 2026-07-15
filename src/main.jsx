@@ -125,6 +125,30 @@ type: "Woven label",
 src: "/design/DSC00196.webp",
 layout: "photo",
 },
+{
+title: "Editorial design for restaurants and cafés",
+type: "Menu Book",
+src: "/public/design/Namcha_menu book (3D).webp",
+layout: "photo",
+},
+{
+title: "Promotional media for events and campaigns",
+type: "Banner",
+src: "/public/design/Hyena (3D material)-01.webp",
+layout: "photo",
+},
+{
+title: "A popular marketing and promotional material",
+type: "Flyer",
+src: "/public/design/Resto_fyler (3D).webp",
+layout: "photo",
+},
+{
+title: "An effective marketing and sales tool",
+type: "Poster",
+src: "/public/design/KJJ (3D).webp",
+layout: "photo",
+},
 ];
 
 const threeDGallery = [
