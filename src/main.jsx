@@ -213,7 +213,7 @@ body:
 "A compact system view for front-end work: structured layout, responsive components, direct navigation, and a clean visual rhythm for website projects.",
 cover: {
 type: "video",
-src: "/web-project/IMG_5774.MOV",
+src: "/web-project/Figma UI.mov",
 label: "BOLD Studio website preview video",
 },
 gallery: webProjectGallery,
