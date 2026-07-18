@@ -275,8 +275,8 @@ return (
 <main>
 <section className="hero" id="top">
 <div className="hero-copy">
-<p className="eyebrow">Visual Designer / Front-End Web Developer</p>
-<h1>Visual designer and front-end web developer all in one package.</h1>
+<p className="eyebrow">Graphic Designer / Front-End Web Developer</p>
+<h1>Graphic designer and front-end web developer all in one package.</h1>
 <p className="hero-text">
 I’m Denny Berlin, a visual designer and front-end web developer from Malang, East Java, Indonesia. My work combines graphic design foundations with interface systems, responsive layouts, and React-based front-end experiences.
 </p>
