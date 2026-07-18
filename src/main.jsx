@@ -321,7 +321,7 @@ Contact Me
 <h2>Portfolio Position</h2>
 </div>
 <p>
-<strong>Front-end focused visual designer with React-based UI experience.</strong>
+<strong>Graphic Designer and Front-End Web Developer with experience in React-based UI development, responsive web design, and Adobe Creative Suite.</strong>
 </p>
 </section>
 
