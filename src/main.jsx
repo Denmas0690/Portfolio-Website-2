@@ -48,7 +48,14 @@ cta: "View 3D system",
 },
 ];
 
-const tools = ["Adobe Suite", "Figma", "Visual Studio Code", "Blender 3D", "React"];
+const tools = [
+"Adobe Suite",
+"Figma",
+"Visual Studio Code",
+"Blender 3D",
+"React",
+"Professional Camera (DSLR/Mirrorless)",
+];
 
 const certificate = {
 title: "HTML, CSS, JavaScript, React",
@@ -149,6 +156,54 @@ type: "Poster",
 src: "design/KJJ (3D).webp",
 layout: "photo",
 },
+{
+title: "Photography assets for multiple media applications",
+type: "Photoshoot",
+src: "design/WhatsApp Image 2024-05-01 at 10.47.17.webp",
+layout: "photo",
+},
+{
+title: "Photography assets for multiple media applications",
+type: "Photoshoot",
+src: "design/WhatsApp Image 2024-05-01 at 10.47.15.webp",
+layout: "photo",
+},
+{
+title: "Photography assets for multiple media applications",
+type: "Photoshoot",
+src: "design/TICKET TO THE MOON_TMPROMAT06_STUDIO_2.webp",
+layout: "photo",
+},
+{
+title: "Photography assets for multiple media applications",
+type: "Photoshoot",
+src: "design/DSC00224.webp",
+layout: "photo",
+},
+{
+title: "Social media content adapted for multiple platform formats",
+type: "Social Media Content (16:9)",
+src: "design/Screenshot 2026-07-24 at 17.11.16.webp",
+layout: "photo",
+},
+{
+title: "Social media content adapted for multiple platform formats",
+type: "Social Media Content (16:9)",
+src: "design/Screenshot 2026-07-24 at 17.07.35.webp",
+layout: "photo",
+},
+{
+title: "Social media content adapted for multiple platform formats",
+type: "Social Media Content (9:16)",
+src: "design/Screenshot 2026-07-24 at 17.23.20.webp",
+layout: "photo",
+},
+{
+title: "Social media content adapted for multiple platform formats",
+type: "Social Media Content (9:16)",
+src: "design/Screenshot 2026-07-24 at 17.23.20 copy.webp",
+layout: "photo",
+},
 ];
 
 const threeDGallery = [
@@ -245,9 +300,9 @@ gallery: webProjectGallery,
 {
 id: "packaging-system",
 eyebrow: "Graphic Design System",
-heading: "Graphic design systems across packaging, magazine layouts, dielines, and product mockups.",
+heading: "Graphic design systems across packaging, magazine layouts, dielines, and product mockups, including photography and videography work.",
 body:
-"A compact system view showing how layout, production artwork, structural dielines, product labels, and presentation visuals work together across print and packaging formats.",
+"A compact system view showing how layout, production artwork, structural dielines, product labels, and presentation visuals work together across print and packaging formats, from raw footage to final post-production.",
 cover: {
 type: "image",
 src: "/packaging/lifestyle-cover.webp",
@@ -276,7 +331,7 @@ return (
 <section className="hero" id="top">
 <div className="hero-copy">
 <p className="eyebrow">Graphic Designer / Front-End Web Developer</p>
-<h1>Graphic designer and front-end web developer all in one package.</h1>
+<h1>Graphic design, photo/video, and front-end web development all in one package.</h1>
 <p className="hero-text">
 I’m Denny Berlin, a graphic designer and front-end web developer from Malang, East Java, Indonesia. My work combines graphic design foundations with interface systems, responsive layouts, and React-based front-end experiences.
 </p>
