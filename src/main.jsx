@@ -468,9 +468,9 @@ preload="metadata"
 <BadgeCheck size={22} />
 <h3>Verified Certificate</h3>
 </div>
-<div>
-<strong>{certificate.title}</strong>
-<p>{certificate.provider}</p>
+<div className="certificate-tags">
+<span>{certificate.title}</span>
+<span>{certificate.provider}</span>
 <span>{certificate.status}</span>
 </div>
 </div>

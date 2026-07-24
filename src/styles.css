@@ -541,44 +541,41 @@ font-weight: 780;
 }
 
 .certificate-card {
-display: grid;
-grid-template-columns: 210px minmax(0, 1fr);
-gap: var(--space-xl);
 max-width: 760px;
 margin-top: var(--space-lg);
-border: 1px solid var(--line);
+border: 1px solid var(--ink);
 border-radius: 8px;
 padding: var(--space-card);
-background: #fff;
+background: var(--ink);
+color: #fff;
 }
 
 .certificate-head {
 display: flex;
 align-items: center;
 gap: var(--space-sm);
-color: #587d73;
+margin-bottom: var(--space-xl);
+color: #fff;
 }
 
 .certificate-head h3 {
 margin: 0;
-color: var(--ink);
 }
 
-.certificate-card strong {
-display: block;
-margin-bottom: var(--space-xs);
-}
-
-.certificate-card p {
-margin-bottom: var(--space-xs);
-color: var(--ink);
+.certificate-tags {
+display: grid;
+gap: var(--space-xs);
+color: #fff;
+font-size: 1rem;
 line-height: 1.6;
 }
 
-.certificate-card span {
-color: #587d73;
-font-size: 0.88rem;
-font-weight: 820;
+.certificate-tags span {
+color: inherit;
+font-weight: 620;
+padding: 0;
+background: transparent;
+border: 0;
 }
 
 .experience-list {
