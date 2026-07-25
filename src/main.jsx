@@ -181,6 +181,18 @@ src: "design/DSC00224.webp",
 layout: "photo",
 },
 {
+title: "Photography assets for multiple media applications",
+type: "Photoshoot",
+src: "design/Namcha-2 copy.webp",
+layout: "photo",
+},
+{
+title: "Photography assets for multiple media applications",
+type: "Photoshoot",
+src: "design/IMG_3430.webp",
+layout: "photo",
+},
+{
 title: "Social media content adapted for multiple platform formats",
 type: "Social Media Content (16:9)",
 src: "design/Screenshot 2026-07-24 at 17.11.16.webp",
