@@ -172,18 +172,18 @@ padding: 0 20px;
 }
 
 .board-header span {
-width: 10px;
-height: 10px;
-border-radius: 999px;
-background: var(--mint);
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--coral);
 }
 
 .board-header span:nth-child(2) {
-background: var(--coral);
+  background: var(--mint);
 }
 
 .board-header span:nth-child(3) {
-background: var(--butter);
+  background: var(--butter);
 }
 
 .package-scene {

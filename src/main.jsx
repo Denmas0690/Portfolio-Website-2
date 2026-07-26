@@ -17,16 +17,6 @@ import "./styles.css";
 
 const caseStudies = [
 {
-title: "Front-End System",
-type: "Front-End",
-summary:
-"A React-based portfolio interface shaped around clear layout, reusable components, responsive behavior, and simple user flows.",
-impact: "Built with React",
-color: "case-frontend",
-target: "#front-end-system",
-cta: "View front-end system",
-},
-{
 title: "Graphic Design System",
 type: "Graphic Design",
 summary:
@@ -35,6 +25,16 @@ impact: "Built for visual clarity",
 color: "case-design",
 target: "#packaging-system",
 cta: "View graphic design system",
+},
+{
+title: "Front-End System",
+type: "Front-End",
+summary:
+"A React-based portfolio interface shaped around clear layout, reusable components, responsive behavior, and simple user flows.",
+impact: "Built with React",
+color: "case-frontend",
+target: "#front-end-system",
+cta: "View front-end system",
 },
 {
 title: "3D System",
@@ -297,19 +297,6 @@ linkLabel: "Visit live site",
 
 const systemShowcases = [
 {
-id: "front-end-system",
-eyebrow: "Front-End System",
-heading: "React-based interface direction built from clear, reusable sections.",
-body:
-"A compact system view for front-end work: structured layout, responsive components, direct navigation, and a clean visual rhythm for website projects.",
-cover: {
-type: "video",
-src: "/web-project/Figma UI.mov",
-label: "BOLD Studio website preview video",
-},
-gallery: webProjectGallery,
-},
-{
 id: "packaging-system",
 eyebrow: "Graphic Design System",
 heading: "Graphic design systems across packaging, magazine layouts, dielines, and product mockups, including photography and videography work.",
@@ -321,6 +308,19 @@ src: "/packaging/lifestyle-cover.webp",
 alt: "Lifestyle portrait holding finished Ticket To The Moon packaging",
 },
 gallery: packagingGallery,
+},
+{
+id: "front-end-system",
+eyebrow: "Front-End System",
+heading: "React-based interface direction built from clear, reusable sections.",
+body:
+"A compact system view for front-end work: structured layout, responsive components, direct navigation, and a clean visual rhythm for website projects.",
+cover: {
+type: "video",
+src: "/web-project/Figma UI.mov",
+label: "BOLD Studio website preview video",
+},
+gallery: webProjectGallery,
 },
 {
 id: "three-d-system",
@@ -358,25 +358,25 @@ Contact Me
 
 <div className="hero-visual" aria-label="Portfolio preview artwork">
 <div className="product-board">
-<div className="board-header">
-<span></span>
-<span></span>
-<span></span>
-</div>
-<div className="package-scene">
-<div className="capability-icon frontend-icon">
-<MonitorSmartphone size={34} strokeWidth={1.8} />
-<strong>Front-End</strong>
-</div>
-<div className="capability-icon design-icon">
-<PenTool size={34} strokeWidth={1.8} />
-<strong>Graphic Design</strong>
-</div>
-<div className="capability-icon three-d-icon">
-<Boxes size={34} strokeWidth={1.8} />
-<strong>3D</strong>
-</div>
-</div>
+            <div className="board-header">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div className="package-scene">
+              <div className="capability-icon design-icon">
+                <PenTool size={34} strokeWidth={1.8} />
+                <strong>Graphic Design</strong>
+              </div>
+              <div className="capability-icon frontend-icon">
+                <MonitorSmartphone size={34} strokeWidth={1.8} />
+                <strong>Front-End</strong>
+              </div>
+              <div className="capability-icon three-d-icon">
+                <Boxes size={34} strokeWidth={1.8} />
+                <strong>3D</strong>
+              </div>
+            </div>
 </div>
 </div>
 </div>
