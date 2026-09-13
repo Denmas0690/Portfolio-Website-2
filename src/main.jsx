@@ -17,16 +17,6 @@ import "./styles.css";
 
 const caseStudies = [
 {
-title: "Graphic Design System",
-type: "Graphic Design",
-summary:
-"A structured visual system across packaging, campaign assets, and production-ready artwork with consistent brand logic.",
-impact: "Built for visual clarity",
-color: "case-design",
-target: "#packaging-system",
-cta: "View graphic design system",
-},
-{
 title: "Front-End System",
 type: "Front-End",
 summary:
@@ -35,6 +25,16 @@ impact: "Built with React",
 color: "case-frontend",
 target: "#front-end-system",
 cta: "View front-end system",
+},
+{
+title: "Graphic Design System",
+type: "Graphic Design",
+summary:
+"A structured visual system across packaging, campaign assets, and production-ready artwork with consistent brand logic.",
+impact: "Built for visual clarity",
+color: "case-design",
+target: "#packaging-system",
+cta: "View graphic design system",
 },
 {
 title: "3D System",
@@ -245,7 +245,7 @@ const webProjectGallery = [
 {
 title: "BOLD Studio Team website",
 type: "Website Agency",
-src: "/web-project/Screenshot%202026-07-06%20at%2014.35.23.png",
+src: "/web-project/DYFS Tracker.png",
 note: "A front-end website built with React, JavaScript, HTML, and CSS.",
 href: "https://boldstudio.online",
 linkLabel: "Visit live site",
@@ -258,18 +258,18 @@ note: "Built with Kotlin as an Android app that connects with a physical trackin
 layout: "app-preview",
 },
 {
-title: "TTTM product customizer",
-type: "E-commerce UI",
-src: "/web-project/Screenshot%202026-07-06%20at%2012.29.17.png",
-note: "Front-end UI work focused on product customization, option selection, color selection, and responsive e-commerce layout.",
-href: "https://ticketothemoon.com",
-linkLabel: "Visit live site",
+title: "House Café Order System",
+type: "POS Web App",
+src: "/web-project/Cafe POS.png",
+note: "A responsive point-of-sale interface for café operations, featuring menu browsing, category filtering, order management.",
+/* href: "https://ticketothemoon.com",
+linkLabel: "Visit live site", */
 },
 {
-title: "TTTM bundle interface",
-type: "UI prototype",
-src: "/web-project/Screenshot%202026-07-06%20at%2012.29.57.png",
-note: "Figma interface prototype for product bundles, built around reusable layout patterns and product components.",
+title: "Flux Cash Flow Dashboard",
+type: "Finance UI / UX",
+src: "/app/Flux.png",
+note: "A mobile-first financial dashboard concept designed to help businesses track income, expenses, transactions, and overall cash flow.",
 },
 {
 title: "TTTM product campaign layout",
@@ -280,7 +280,7 @@ note: "Campaign concept exploring brand imagery, layout structure, and responsiv
 {
 title: "Nic Nic website",
 type: "Snack shop website",
-src: "/web-project/Screenshot%202026-07-06%20at%2014.40.18.png",
+src: "/web-project/Nic Nic.png",
 note: "React landing page based on the client's brand guidelines, product storytelling, and mobile-friendly sections.",
 href: "https://nicnic.id",
 linkLabel: "Visit live site",
@@ -297,19 +297,6 @@ linkLabel: "Visit live site",
 
 const systemShowcases = [
 {
-id: "packaging-system",
-eyebrow: "Graphic Design System",
-heading: "Graphic design systems across packaging, magazine layouts, dielines, and product mockups, including photography and videography work.",
-body:
-"A compact system view showing how layout, production artwork, structural dielines, product labels, and presentation visuals work together across print and packaging formats, from raw footage to final post-production.",
-cover: {
-type: "image",
-src: "/packaging/lifestyle-cover.webp",
-alt: "Lifestyle portrait holding finished Ticket To The Moon packaging",
-},
-gallery: packagingGallery,
-},
-{
 id: "front-end-system",
 eyebrow: "Front-End System",
 heading: "React-based interface direction built from clear, reusable sections.",
@@ -321,6 +308,19 @@ src: "/web-project/Figma UI.mov",
 label: "BOLD Studio website preview video",
 },
 gallery: webProjectGallery,
+},
+{
+id: "packaging-system",
+eyebrow: "Graphic Design System",
+heading: "Graphic design systems across packaging, magazine layouts, dielines, and product mockups, including photography and videography work.",
+body:
+"A compact system view showing how layout, production artwork, structural dielines, product labels, and presentation visuals work together across print and packaging formats, from raw footage to final post-production.",
+cover: {
+type: "image",
+src: "/packaging/lifestyle-cover.webp",
+alt: "Lifestyle portrait holding finished Ticket To The Moon packaging",
+},
+gallery: packagingGallery,
 },
 {
 id: "three-d-system",
@@ -358,25 +358,25 @@ Contact Me
 
 <div className="hero-visual" aria-label="Portfolio preview artwork">
 <div className="product-board">
-            <div className="board-header">
-              <span></span>
-              <span></span>
-              <span></span>
-            </div>
-            <div className="package-scene">
-              <div className="capability-icon design-icon">
-                <PenTool size={34} strokeWidth={1.8} />
-                <strong>Graphic Design</strong>
-              </div>
-              <div className="capability-icon frontend-icon">
-                <MonitorSmartphone size={34} strokeWidth={1.8} />
-                <strong>Front-End</strong>
-              </div>
-              <div className="capability-icon three-d-icon">
-                <Boxes size={34} strokeWidth={1.8} />
-                <strong>3D</strong>
-              </div>
-            </div>
+<div className="board-header">
+<span></span>
+<span></span>
+<span></span>
+</div>
+<div className="package-scene">
+<div className="capability-icon frontend-icon">
+<MonitorSmartphone size={34} strokeWidth={1.8} />
+<strong>Front-End</strong>
+</div>
+<div className="capability-icon design-icon">
+<PenTool size={34} strokeWidth={1.8} />
+<strong>Graphic Design</strong>
+</div>
+<div className="capability-icon three-d-icon">
+<Boxes size={34} strokeWidth={1.8} />
+<strong>3D</strong>
+</div>
+</div>
 </div>
 </div>
 </div>
