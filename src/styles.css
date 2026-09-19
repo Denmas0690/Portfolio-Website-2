@@ -54,6 +54,50 @@ text-decoration: none;
 
 main {
 overflow: hidden;
+position: relative;
+isolation: isolate;
+}
+
+.hexagon-rain {
+position: fixed;
+inset: 0;
+z-index: -1;
+overflow: hidden;
+pointer-events: none;
+}
+
+.hexagon-drop {
+position: absolute;
+top: -160px;
+left: var(--rain-left);
+width: var(--rain-size);
+height: var(--rain-size);
+fill: none;
+stroke: #3e3e3d;
+stroke-width: 6;
+stroke-linejoin: round;
+stroke-linecap: round;
+opacity: 0;
+animation: hexagon-fall 6s var(--rain-delay) linear infinite;
+}
+
+@keyframes hexagon-fall {
+0% { transform: translate3d(-50%, 0, 0); opacity: 0; }
+10%, 85% { opacity: 0.2; }
+100% { transform: translate3d(calc(-50% + var(--rain-drift)), calc(100vh + 320px), 0); opacity: 0; }
+}
+
+@media (max-width: 620px) {
+.hexagon-drop:nth-child(n + 9) { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+.hexagon-drop {
+animation: none;
+top: var(--rain-left);
+transform: translateX(-50%);
+opacity: 0.06;
+}
 }
 
 .hero,

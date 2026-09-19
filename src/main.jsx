@@ -337,9 +337,43 @@ gallery: threeDGallery,
 },
 ];
 
+// Shared edges are drawn once to preserve the weight of the supplied patterns.
+const hexagonPatterns = [
+"M249 42 353 102 353 222 249 282 145 222 145 102Z M145 222 41 282 41 402 145 462 249 402 249 282 M353 222 457 282 457 402 353 462 249 402",
+"M249 42 353 102 353 222 249 282 145 222 145 102Z M145 222 41 282 41 402 145 462 249 402 249 282",
+"M249 42 353 102 353 222 249 282 145 222 145 102Z M353 222 457 282 457 402 353 462 249 402 249 282",
+"M249 132 353 192 353 312 249 372 145 312 145 192Z",
+];
+
+function HexagonRain() {
+return (
+<div className="hexagon-rain" aria-hidden="true">
+{Array.from({ length: 32 }, (_, index) => (
+<svg
+key={index}
+className="hexagon-drop"
+viewBox="0 0 499 504"
+focusable="false"
+style={{
+"--rain-left": `${(index * 37) % 100}%`,
+"--rain-size": `${64 + (index % 4) * 24}px`,
+"--rain-duration": `${30 + (index % 5) * 7}s`,
+"--rain-delay": `${-((index * 13) % 53)}s`,
+"--rain-drift": `${(index % 3 - 1) * 35}px`,
+}}
+>
+<path d={hexagonPatterns[index % hexagonPatterns.length]} />
+</svg>
+))}
+</div>
+);
+}
+
 function App() {
 return (
 <main>
+<HexagonRain />
+
 <section className="hero" id="top">
 <div className="hero-copy">
 <p className="eyebrow">Graphic Designer / Front-End Web Developer</p>
