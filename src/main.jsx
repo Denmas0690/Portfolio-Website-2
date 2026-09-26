@@ -3,13 +3,10 @@ import { createRoot } from "react-dom/client";
 import {
 ArrowRight,
 BadgeCheck,
-Boxes,
 ChevronRight,
 Layers3,
 Mail,
-MonitorSmartphone,
 Package,
-PenTool,
 Phone,
 Sparkles,
 } from "lucide-react";
@@ -377,9 +374,9 @@ return (
 <section className="hero" id="top">
 <div className="hero-copy">
 <p className="eyebrow">Graphic Designer / Front-End Web Developer</p>
-<h1>Graphic design, photo/video, and front-end web development all in one package.</h1>
+<h1>Graphic design, photo/video, and front-end developer all in one package.</h1>
 <p className="hero-text">
-I’m Denny Berlin, a graphic designer and front-end web developer from Malang, East Java, Indonesia. My work combines graphic design foundations with interface systems, responsive layouts, and React-based front-end experiences.
+I’m Denny Berlin, a graphic designer and front-end developer from Malang, East Java, Indonesia. My work combines graphic design foundations with interface systems, responsive layouts, and React-based front-end experiences.
 </p>
 <div className="hero-actions">
 <a className="primary-action" href="#work">
@@ -389,29 +386,15 @@ View Work <ArrowRight size={18} />
 Contact Me
 </a>
 </div>
+</div>
 
-<div className="hero-visual" aria-label="Portfolio preview artwork">
-<div className="product-board">
-<div className="board-header">
-<span></span>
-<span></span>
-<span></span>
-</div>
-<div className="package-scene">
-<div className="capability-icon frontend-icon">
-<MonitorSmartphone size={34} strokeWidth={1.8} />
-<strong>Front-End</strong>
-</div>
-<div className="capability-icon design-icon">
-<PenTool size={34} strokeWidth={1.8} />
-<strong>Graphic Design</strong>
-</div>
-<div className="capability-icon three-d-icon">
-<Boxes size={34} strokeWidth={1.8} />
-<strong>3D</strong>
-</div>
-</div>
-</div>
+<div className="hero-visual" aria-label="Illustration of a custom computer case">
+<div className="computer-orbit">
+<img
+className="computer-art"
+src="/web-project/Old computer.png"
+alt="Custom computer case featuring Denny Berlin's portrait"
+/>
 </div>
 </div>
 </section>
@@ -422,7 +405,7 @@ Contact Me
 <h2>Portfolio Position</h2>
 </div>
 <p>
-<strong>Graphic Designer and Front-End Web Developer with experience in React-based UI development, responsive web design, and Adobe Creative Suite.</strong>
+<strong>Graphic Designer and Front-End Developer with experience in React-based UI development, responsive web design, and Adobe Creative Suite.</strong>
 </p>
 </section>
 
@@ -524,7 +507,7 @@ preload="metadata"
 
 <section className="timeline-section">
 <p className="eyebrow">Career Direction</p>
-<h2>From visual design foundations to creative leadership to front-end web development.</h2>
+<h2>From visual design foundations to creative leadership to front-end developer.</h2>
 <div className="experience-list">
 {experience.map((item) => (
 <article className="experience-card" key={item.company}>
