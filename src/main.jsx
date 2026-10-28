@@ -271,8 +271,8 @@ linkLabel: "Visit live site", */
 {
 title: "Task Master",
 type: "Corporate Web App",
-src: "app/Task Master Web App.webp",
-note: "An exclusive web app designed for task management.",
+src: "/app/Task Master Web App.webp",
+note: "A task management web app developed for internal company use (company branding has been blurred because of confidentiality reason).",
 },
 {
 title: "TTTM product campaign layout",
