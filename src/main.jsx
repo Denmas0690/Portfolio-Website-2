@@ -210,13 +210,13 @@ layout: "photo",
 {
 title: "A motion design for multiple platform formats",
 type: "Social Media Content (9:16)",
-src: "public/design/HW.webp",
+src: "/design/HW.webp",
 layout: "photo",
 },
 {
 title: "A motion design for multiple platform formats",
 type: "Social Media Content (9:16)",
-src: "public/design/Diwali.webp",
+src: "/design/Diwali.webp",
 layout: "photo",
 },
 ];
