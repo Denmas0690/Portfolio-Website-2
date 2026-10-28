@@ -14,14 +14,14 @@ import "./styles.css";
 
 const caseStudies = [
 {
-title: "Front-End System",
+title: "Front-End Developer",
 type: "Front-End",
 summary:
-"A React-based portfolio interface shaped around clear layout, reusable components, responsive behavior, and simple user flows.",
+"A web and app portfolio interface shaped around clear layout, reusable components, responsive behavior, simple user flows alongside with the functions.",
 impact: "Built with React",
 color: "case-frontend",
-target: "#front-end-system",
-cta: "View front-end system",
+target: "#front-end-developer",
+cta: "View front-end developer",
 },
 {
 title: "Graphic Design System",
@@ -139,7 +139,7 @@ layout: "photo",
 title: "Professional layout made in Adobe InDesign",
 type: "Margin, Column, Gutter, Leading, Kerning",
 src: "magazine/Ala Carte Menu.webp",
-layout: "photo",
+layout: "indesign-spread",
 },
 {
 title: "Promotional media for events and campaigns",
@@ -269,10 +269,10 @@ note: "A responsive point-of-sale interface for café operations, featuring menu
 linkLabel: "Visit live site", */
 },
 {
-title: "Flux Cash Flow Dashboard",
-type: "Finance UI / UX",
-src: "/app/Flux.png",
-note: "A mobile-first financial dashboard concept designed to help businesses track income, expenses, transactions, and overall cash flow.",
+title: "Task Master",
+type: "Corporate Web App",
+src: "app/Task Master Web App.webp",
+note: "An exclusive web app designed for task management.",
 },
 {
 title: "TTTM product campaign layout",
@@ -300,11 +300,11 @@ linkLabel: "Visit live site",
 
 const systemShowcases = [
 {
-id: "front-end-system",
-eyebrow: "Front-End System",
-heading: "React-based interface direction built from clear, reusable sections.",
+id: "front-end-developer",
+eyebrow: "Front-End Developer",
+heading: "From HTML, CSS, Javascript, React.js, into the Node.js and PostgreSQL.",
 body:
-"A compact system view for front-end work: structured layout, responsive components, direct navigation, and a clean visual rhythm for website projects.",
+"Building intuitive, responsive, and user-friendly web interfaces, with experience developing full-stack applications using React.js, Node.js, and PostgreSQL.",
 cover: {
 type: "video",
 src: "/web-project/DYFS for porto web.mp4",

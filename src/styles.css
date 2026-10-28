@@ -471,17 +471,23 @@ object-fit: cover;
 object-position: center;
 }
 
+.packaging-item.indesign-spread img {
+background-color: black;
+object-fit: contain;
+object-position: center;
+}
+
 .packaging-item.app-preview img {
 object-fit: cover;
 object-position: center;
 }
 
-#front-end-system .packaging-grid {
+#front-end-developer .packaging-grid {
 grid-template-columns: minmax(0, 1fr);
 gap: var(--space-row);
 }
 
-#front-end-system .packaging-item img {
+#front-end-developer .packaging-item img {
 height: auto;
 aspect-ratio: 16 / 9;
 object-fit: cover;
