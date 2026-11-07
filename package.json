@@ -5,10 +5,10 @@
   "type": "module",
   "packageManager": "pnpm@11.5.3",
   "scripts": {
-    "start": "vite --host 127.0.0.1 --open",
-    "dev": "vite --host 127.0.0.1",
+    "start": "vite --host 127.0.0.1 --open --port 5174",
+    "dev": "vite --host 127.0.0.1 --port 5174",
     "build": "vite build",
-    "preview": "vite preview --host 127.0.0.1"
+    "preview": "vite preview --host 127.0.0.1 --port 5175"
   },
   "dependencies": {
     "vite": "^6.0.7",

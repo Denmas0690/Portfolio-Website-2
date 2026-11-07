@@ -31,7 +31,7 @@ Could not find pnpm or npm.
 Please install Node.js from https://nodejs.org, then open a new Terminal window
 and run:
 
-  cd /Users/the_blessed_one/Documents/Codex/2026-06-20/gr
+  cd "/Users/the_blessed_one/Documents/Web app projects/2026-06-20/Web Portfolio V.2"
   npm install
   npm start
 MESSAGE

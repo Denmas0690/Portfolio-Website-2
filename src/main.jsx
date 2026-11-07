@@ -88,123 +88,123 @@ const packagingGallery = [
 {
 title: "2nd Tree product",
 type: "Packaging",
-src: "packaging/second-tree-dieline.webp",
+src: "/packaging/second-tree-dieline.webp",
 },
 {
 title: "Hanging Chair product",
 type: "Packaging Box",
-src: "packaging/hanging-chair-dieline.webp",
+src: "/packaging/hanging-chair-dieline.webp",
 },
 {
 title: "Retractable keychain product",
 type: "Accessory packaging",
-src: "packaging/keychain-dieline.webp",
+src: "/packaging/keychain-dieline.webp",
 },
 {
 title: "Corporate T-shirt",
 type: "Banderole packaging",
-src: "packaging/tshirt-dieline.webp",
+src: "/packaging/tshirt-dieline.webp",
 },
 {
 title: "Product catalog",
 type: "Catalog",
-src: "magazine/DSC00648.webp",
+src: "/magazine/DSC00648.webp",
 layout: "photo",
 },
 {
 title: "Custom layout with proper margin setup",
 type: "Layout system",
-src: "magazine/DSC00660.webp",
+src: "/magazine/DSC00660.webp",
 layout: "photo",
 },
 {
 title: "Attachable sticker using recycled material",
 type: "Sticker",
-src: "design/DSC00172.webp",
+src: "/design/DSC00172.webp",
 layout: "photo",
 },
 {
 title: "Design implementation across physical media",
 type: "Woven label",
-src: "design/DSC00196.webp",
+src: "/design/DSC00196.webp",
 layout: "photo",
 },
 {
 title: "Editorial design for restaurants and cafés",
 type: "Menu Book",
-src: "design/Namcha_menu book (3D).webp",
+src: "/design/Namcha_menu book (3D).webp",
 layout: "photo",
 },
 {
 title: "Professional layout made in Adobe InDesign",
 type: "Margin, Column, Gutter, Leading, Kerning",
-src: "magazine/Ala Carte Menu.webp",
+src: "/magazine/Ala Carte Menu.webp",
 layout: "indesign-spread",
 },
 {
 title: "Promotional media for events and campaigns",
 type: "Banner",
-src: "design/Hyena (3D material)-01.webp",
+src: "/design/Hyena (3D material)-01.webp",
 layout: "photo",
 },
 {
 title: "A popular marketing and promotional material",
 type: "Flyer",
-src: "design/Resto_fyler (3D).webp",
+src: "/design/Resto_fyler (3D).webp",
 layout: "photo",
 },
 {
 title: "An effective marketing and sales tool",
 type: "Poster",
-src: "design/KJJ (3D).webp",
+src: "/design/KJJ (3D).webp",
 layout: "photo",
 },
 {
 title: "Photography assets for multiple media applications",
 type: "Photoshoot",
-src: "design/WhatsApp Image 2024-05-01 at 10.47.17.webp",
+src: "/design/WhatsApp Image 2024-05-01 at 10.47.17.webp",
 layout: "photo",
 },
 {
 title: "Photography assets for multiple media applications",
 type: "Photoshoot",
-src: "design/WhatsApp Image 2024-05-01 at 10.47.15.webp",
+src: "/design/WhatsApp Image 2024-05-01 at 10.47.15.webp",
 layout: "photo",
 },
 {
 title: "Photography assets for multiple media applications",
 type: "Photoshoot",
-src: "design/TICKET TO THE MOON_TMPROMAT06_STUDIO_2.webp",
+src: "/design/TICKET TO THE MOON_TMPROMAT06_STUDIO_2.webp",
 layout: "photo",
 },
 {
 title: "Photography assets for multiple media applications",
 type: "Photoshoot",
-src: "design/DSC00224.webp",
+src: "/design/DSC00224.webp",
 layout: "photo",
 },
 {
 title: "Photography assets for multiple media applications",
 type: "Photoshoot",
-src: "design/Namcha-2 copy.webp",
+src: "/design/Namcha-2 copy.webp",
 layout: "photo",
 },
 {
 title: "Photography assets for multiple media applications",
 type: "Photoshoot",
-src: "design/IMG_3430.webp",
+src: "/design/IMG_3430.webp",
 layout: "photo",
 },
 {
 title: "Social media content adapted for multiple platform formats",
 type: "Social Media Content (16:9)",
-src: "design/Screenshot 2026-07-24 at 17.11.16.webp",
+src: "/design/Screenshot 2026-07-24 at 17.11.16.webp",
 layout: "photo",
 },
 {
 title: "Social media content adapted for multiple platform formats",
 type: "Social Media Content (16:9)",
-src: "design/Screenshot 2026-07-24 at 17.07.35.webp",
+src: "/design/Screenshot 2026-07-24 at 17.07.35.webp",
 layout: "photo",
 },
 {
@@ -340,6 +340,53 @@ gallery: threeDGallery,
 },
 ];
 
+const categoryPages = [
+{
+slug: "web",
+navLabel: "Web",
+eyebrow: "Web Portfolio",
+heading: "Responsive web and app experiences.",
+body: "A focused selection of web and app work shaped around clear structure, practical functionality, and responsive interface systems.",
+focus: "Front-end web development with React, JavaScript, responsive layout, and product-focused interface work.",
+visual: {
+src: "/web-project/Old computer.png",
+alt: "Custom computer case featuring Denny Berlin's portrait",
+},
+showcaseId: "front-end-developer",
+},
+{
+slug: "graphic-design",
+navLabel: "Graphic Design",
+eyebrow: "Graphic Design Portfolio",
+heading: "Graphic design for a visual purposes.",
+body: "A focused selection of packaging, campaign, layout, photography, and print work built with deliberate visual systems.",
+focus: "Graphic design across packaging, editorial layouts, campaign media, photography, and production-ready artwork.",
+visual: {
+src: "/web-project/Old computer.png",
+alt: "Custom computer case featuring Denny Berlin's portrait",
+},
+showcaseId: "packaging-system",
+},
+{
+slug: "three-d",
+navLabel: "3D",
+eyebrow: "3D Portfolio",
+heading: "3D mockups for variant uses.",
+body: "A focused selection of dimensional work for product presentation, booth concepts, and spatial design decisions.",
+focus: "3D visualisation for product concepts, retail environments, display systems, and presentation-ready mockups.",
+visual: {
+src: "/web-project/Old computer.png",
+alt: "Custom computer case featuring Denny Berlin's portrait",
+},
+showcaseId: "three-d-system",
+},
+];
+
+function getCurrentCategory() {
+const path = window.location.pathname.replace(/\/+$/, "");
+return categoryPages.find((category) => path === `/${category.slug}`) || categoryPages[0];
+}
+
 // Shared edges are drawn once to preserve the weight of the supplied patterns.
 const hexagonPatterns = [
 "M249 42 353 102 353 222 249 282 145 222 145 102Z M145 222 41 282 41 402 145 462 249 402 249 282 M353 222 457 282 457 402 353 462 249 402",
@@ -373,17 +420,34 @@ style={{
 }
 
 function App() {
+const category = getCurrentCategory();
+const showcase = systemShowcases.find((item) => item.id === category.showcaseId);
+
 return (
 <main>
 <HexagonRain />
 
+<header className="site-nav">
+{/* <a className="site-brand" href="/web/">Denny Berlin<span>Portfolio</span></a> */}
+<nav className="category-nav" aria-label="Portfolio categories">
+{categoryPages.map((item) => (
+<a
+className={item.slug === category.slug ? "active" : ""}
+href={`/${item.slug}/`}
+key={item.slug}
+aria-current={item.slug === category.slug ? "page" : undefined}
+>
+{item.navLabel}
+</a>
+))}
+</nav>
+</header>
+
 <section className="hero" id="top">
 <div className="hero-copy">
-<p className="eyebrow">Graphic Designer / Front-End Web Developer</p>
-<h1>Graphic design, photo/video, and front-end developer all in one package.</h1>
-<p className="hero-text">
-I’m Denny Berlin, a graphic designer and front-end developer from Malang, East Java, Indonesia. My work combines graphic design foundations with interface systems, responsive layouts, and React-based front-end experiences.
-</p>
+<p className="eyebrow">{category.eyebrow}</p>
+<h1>{category.heading}</h1>
+<p className="hero-text">{category.body}</p>
 <div className="hero-actions">
 <a className="primary-action" href="#work">
 View Work <ArrowRight size={18} />
@@ -394,13 +458,9 @@ Contact Me
 </div>
 </div>
 
-<div className="hero-visual" aria-label="Illustration of a custom computer case">
-<div className="computer-orbit">
-<img
-className="computer-art"
-src="/web-project/Old computer.png"
-alt="Custom computer case featuring Denny Berlin's portrait"
-/>
+<div className="hero-visual" aria-label={category.visual.alt}>
+<div className="category-visual">
+<img className="category-art" src={category.visual.src} alt={category.visual.alt} />
 </div>
 </div>
 </section>
@@ -408,41 +468,13 @@ alt="Custom computer case featuring Denny Berlin's portrait"
 <section className="positioning">
 <div>
 <Sparkles size={24} />
-<h2>Portfolio Position</h2>
+<h2>Category Focus</h2>
 </div>
-<p>
-<strong>Graphic Designer and Front-End Developer with experience in React-based UI development, responsive web design, and Adobe Creative Suite.</strong>
-</p>
+<p><strong>{category.focus}</strong></p>
 </section>
 
 <section className="work-section" id="work">
-<div className="section-heading">
-<p className="eyebrow">Selected Work</p>
-<h2>Case studies built around business-ready design.</h2>
-</div>
-<div className="case-grid">
-{caseStudies.map((study) => (
-<article className="case-card" key={study.title}>
-<div className={`case-art ${study.color}`}>
-<div className="art-panel"></div>
-<div className="art-strip"></div>
-<div className="art-chip"></div>
-</div>
-<div className="case-content">
-<p>{study.type}</p>
-<h3>{study.title}</h3>
-<span>{study.impact}</span>
-<p>{study.summary}</p>
-<a href={study.target}>
-{study.cta} <ChevronRight size={16} />
-</a>
-</div>
-</article>
-))}
-</div>
-
-{systemShowcases.map((showcase) => (
-<section className="packaging-showcase" id={showcase.id} key={showcase.id}>
+<section className="packaging-showcase category-showcase" id={showcase.id}>
 <div className="packaging-intro">
 <p className="eyebrow">{showcase.eyebrow}</p>
 <h2>{showcase.heading}</h2>
@@ -467,7 +499,7 @@ preload="metadata"
 
 <div className="packaging-grid">
 {showcase.gallery.map((item) => (
-<figure className={`packaging-item ${item.layout || ""}`} key={`${showcase.id}-${item.title}`}>
+<figure className={`packaging-item ${item.layout || ""}`} key={`${showcase.id}-${item.title}-${item.src}`}>
 <img src={item.src} alt={`${item.title} ${item.type}`} loading="lazy" />
 <figcaption>
 <span>{item.type}</span>
@@ -483,7 +515,6 @@ preload="metadata"
 ))}
 </div>
 </section>
-))}
 </section>
 
 <section className="skills-section" id="skills">
