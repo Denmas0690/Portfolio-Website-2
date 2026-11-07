@@ -347,7 +347,7 @@ navLabel: "Web",
 eyebrow: "Web Portfolio",
 heading: "Responsive web and app experiences.",
 body: "A focused selection of web and app work shaped around clear structure, practical functionality, and responsive interface systems.",
-focus: "Front-end web development with React, JavaScript, responsive layout, and product-focused interface work.",
+focus: "Front-end web development with React, JavaScript, responsive layout, and product-focused interface work. Combining functional development with user-centered UI/UX design, Figma prototyping, and structured wireframing to create intuitive digital experiences.",
 visual: {
 src: "/web-project/Old computer.png",
 alt: "Custom computer case featuring Denny Berlin's portrait",
@@ -564,7 +564,7 @@ preload="metadata"
 <section className="contact-section" id="contact">
 <div>
 <p className="eyebrow">Next Role</p>
-<h2>Available for visual design and front-end web development roles.</h2>
+<h2>Available for visual design, web and app project roles.</h2>
 </div>
 <div className="contact-actions">
 <a className="mail-action" href="mailto:dennyberlin@proton.me">
