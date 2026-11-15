@@ -117,12 +117,14 @@ type: "Layout system",
 src: "/magazine/DSC00660.webp",
 layout: "photo",
 },
+/*
 {
 title: "Attachable sticker using recycled material",
 type: "Sticker",
 src: "/design/DSC00172.webp",
 layout: "photo",
 },
+*/
 {
 title: "Design implementation across physical media",
 type: "Woven label",
