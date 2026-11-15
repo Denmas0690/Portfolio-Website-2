@@ -142,10 +142,19 @@ src: "/magazine/Ala Carte Menu.webp",
 layout: "indesign-spread",
 },
 {
+title: "Marketing activation",
+type: "Die Cut",
+src: "/design/Dice Box.webp",
+},
+{
+title: "Corporate vehicle rebranding",
+type: "Cutting Sticker",
+src: "/design/Mitsubishi Colt L300 ( brand mockup ).webp",
+},
+{
 title: "Promotional media for events and campaigns",
 type: "Banner",
 src: "/design/Hyena (3D material)-01.webp",
-layout: "photo",
 },
 {
 title: "A popular marketing and promotional material",
