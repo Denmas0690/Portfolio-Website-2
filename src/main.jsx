@@ -304,7 +304,7 @@ linkLabel: "Visit live site",
 {
 title: "King Wijaya Elektronik website",
 type: "Electronics shop website",
-src: "/web-project/Screenshot%202026-07-06%20at%2014.52.31.png",
+src: "/web-project/KWJ Web.webp",
 note: "A online store website that provide a direct order form.",
 href: "https://kingwijayaelektronik.id",
 linkLabel: "Visit live site",
