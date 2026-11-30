@@ -296,7 +296,7 @@ linkLabel: "Visit live site",
 {
 title: "Nic Nic website",
 type: "Snack shop website",
-src: "/web-project/Nic Nic.png",
+src: "/web-project/Nic Nic Web.webp",
 note: "A product website based on the client's brand guidelines, product storytelling, and mobile-friendly sections.",
 href: "https://nicnic.id",
 linkLabel: "Visit live site",
