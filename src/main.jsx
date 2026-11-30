@@ -274,7 +274,7 @@ layout: "app-preview",
 {
 title: "House Café Order System",
 type: "POS Web App",
-src: "/web-project/POS App.webp",
+src: "/app/POS App.webp",
 note: "A responsive point-of-sale interface for café operations, featuring menu browsing, category filtering, order management.",
 /* href: "https://ticketothemoon.com",
 linkLabel: "Visit live site", */
