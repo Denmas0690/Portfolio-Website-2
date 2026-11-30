@@ -259,7 +259,7 @@ const webProjectGallery = [
 {
 title: "BOLD Studio Team website",
 type: "Website Agency",
-src: "/web-project/DYFS Tracker.png",
+src: "/web-project/BOLD Studio ft. DYFS App.webp",
 note: "A company brand website with adjustable navigation options.",
 /* href: "https://boldstudio.online",
 linkLabel: "Visit live site", */
